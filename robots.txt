@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://handofflabs.pages.dev/sitemap.xml

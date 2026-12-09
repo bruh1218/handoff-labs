@@ -1,0 +1,20 @@
+# Handoff Labs
+
+> Handoff Labs is an independent contractor that sets up and runs missed call text back and other AI automations for US home service businesses (HVAC, plumbing, roofing and similar trades).
+
+## Services
+- Win more jobs: missed-call text-back, instant replies to web leads, estimate follow-up.
+- Get paid faster: invoice and payment reminders.
+- Keep customers coming back: review requests, maintenance reminders (with consent), rebooking.
+- Run the office: job-software and CRM sync, simple monthly reporting.
+
+## How it works
+Free 20-minute audit, then a fixed quote. Most builds go live in about 14 days. The client owns every account. 3-month minimum, then month to month.
+
+## Pricing (USD)
+- Founding client: $300/month + $500 setup (one automation)
+- Starter: $350/month + $1,200 setup (one automation, fully managed)
+- Growth: $650/month + $2,800 setup (up to three automations)
+
+## Contact
+Request a free audit through the form: https://handofflabs.pages.dev/#contact
