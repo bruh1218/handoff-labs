@@ -16,5 +16,8 @@ Free 20-minute audit, then a fixed quote. Most builds go live in about 14 days. 
 - Starter: $350/month + $1,200 setup (one automation, fully managed)
 - Growth: $650/month + $2,800 setup (up to three automations)
 
+## Pages by trade
+- [Missed call text back for HVAC companies](https://handofflabs.pages.dev/missed-call-text-back-hvac)
+
 ## Contact
 Request a free audit through the form: https://handofflabs.pages.dev/#contact
