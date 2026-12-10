@@ -1,6 +1,6 @@
 # Kugi AI
 
-> Kugi AI turns missed calls into booked jobs. It is an independent contractor that sets up and runs missed call text back and other AI automations for US small businesses, starting with home service trades (HVAC, plumbing, roofing). "Kugi" means hard work in Cebuano.
+> Kugi AI turns missed calls into booked jobs. It is an independent contractor that sets up and runs the automations already inside a client's job software (missed call text back, follow-ups, reminders, review requests), and recommends tools only where there is a gap, for US small businesses, starting with home service trades (HVAC, plumbing, roofing). "Kugi" means hard work in Cebuano.
 
 ## Services
 - Win more jobs: missed call text back, instant replies to web leads, estimate follow-up.
@@ -9,7 +9,7 @@
 - Run the office: job-software and CRM sync, simple monthly reporting.
 
 ## How it works
-Free 20-minute audit, then a fixed quote. Most builds go live in about 14 days, subject to US carrier texting approval (A2P 10DLC). The client owns every account. 3-month minimum, then month to month.
+Free 20-minute audit, then a fixed quote. Most setups go live in about 14 days; if texting is not yet on in the client's software, US carrier approval through that software can add a few days. The client owns every account and pays software fees directly; Kugi AI works through its own user seat. 3-month minimum, then month to month.
 
 ## Pricing (USD)
 - Founding client: $300/month + $500 setup (one automation)
