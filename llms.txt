@@ -9,12 +9,12 @@
 - Run the office: job-software and CRM sync, simple monthly reporting.
 
 ## How it works
-Free 20-minute audit, then a fixed quote. Most setups go live in about 14 days; if texting is not yet on in the client's software, US carrier approval through that software can add a few days. The client owns every account and pays software fees directly; Kugi AI works through its own user seat. 3-month minimum, then month to month.
+Free 20-minute audit, then a fixed quote. Most setups go live in about 14 days; if texting is not yet on in the client's software, US carrier approval through that software can add a few days. The client owns every account and pays software fees directly; Kugi AI works through its own user seat. Month to month with 30 days' notice.
 
 ## Pricing (USD)
-- Founding client: $300/month + $500 setup (one automation)
-- Starter: $350/month + $1,200 setup (one automation, fully managed)
-- Growth: $650/month + $2,800 setup (up to three automations)
+- Founding client (3 spots): $150/month + $100 setup, refunded within 30 days
+- Starter: $297/month + $297 setup (missed call text back, estimate follow-up, review requests)
+- Growth: $597/month + $997 setup (Starter plus payment reminders, QuickBooks sync, Monday summary)
 
 ## Pages by trade
 - [Missed call text back for HVAC companies](https://kugiai.pages.dev/missed-call-text-back-hvac)
