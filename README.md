@@ -1,13 +1,14 @@
-# Handoff Labs website
+# Kugi AI website
 
-Static one-page site. No build step.
+Static site, no build step. Cloudflare Pages serves the repo root.
 
-- Production: https://handofflabs.pages.dev (branch `main`)
-- Staging: the `staging` branch, published by Cloudflare Pages at https://staging.handofflabs.pages.dev (not indexed by search engines)
+- Production: https://kugiai.pages.dev (branch `main`)
+- Staging: branch `staging` at https://staging.kugiai.pages.dev (not indexed)
+- Old address handofflabs.pages.dev redirects here via `_worker.js`.
 
 ## Workflow
-1. Make changes on `staging`, push, check the staging link.
-2. When it looks right, merge `staging` into `main`. Production updates in about a minute.
+1. Change `staging`, check the staging link.
+2. Merge into `main`; production updates in about a minute.
 
-## When the domain is bought
-Replace `https://handofflabs.pages.dev` with the new domain in index.html, robots.txt, sitemap.xml and llms.txt, add the domain in Cloudflare Pages, and redirect handofflabs.pages.dev to it.
+## When kugiai.com is bought
+Replace `https://kugiai.pages.dev` with https://kugiai.com in all HTML files, robots.txt, sitemap.xml and llms.txt, add the domain in Cloudflare Pages, and point `_worker.js` redirects at it.
