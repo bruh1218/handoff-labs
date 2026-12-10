@@ -41,8 +41,8 @@ ICONS = [
     '<path d="M8 2v4M16 2v4M3 10h18"/><rect x="3" y="4" width="18" height="18" rx="2"/>',
     '<path d="M3 3h18v18H3z"/><path d="M3 9h18M9 21V9"/>',
 ]
-PRICE_FAQ = ("Missed call text back on its own is the Starter plan: $350 a month plus a $1,200 one-time setup, "
-             "or $300 a month plus $500 setup for the 3 founding clients. Any texting or AI fees from your software stay on your own bill.")
+PRICE_FAQ = ("Missed call text back comes in the Starter plan with estimate follow-up and review requests: $297 a month plus a $297 one-time setup. "
+             "The 3 founding clients pay $150 a month plus $100 setup, refunded if they leave within 30 days. Any texting or AI fees from your software stay on your own bill.")
 SPEED = ("If texting isn't switched on in your software yet, it needs US carrier approval, which runs through your software. "
          "I help you file it on day one; it can add a few days.")
 
@@ -140,7 +140,7 @@ def build(t):
        "description":t["desc"],"areaServed":{"@type":"Country","name":"United States"},
        "audience":{"@type":"BusinessAudience","name":t["plural"]},
        "provider":{"@type":"ProfessionalService","@id":SITE+"/#business","name":BRAND,"url":SITE+"/"},
-       "offers":{"@type":"Offer","name":"Starter","price":"350","priceCurrency":"USD","description":"One automation, fully managed, $1,200 setup, 3-month minimum"}},
+       "offers":{"@type":"Offer","name":"Starter","price":"297","priceCurrency":"USD","description":"Missed call text back, estimate follow-up and review requests, $297 setup, month to month"}},
       {"@type":"BreadcrumbList","itemListElement":[
        {"@type":"ListItem","position":1,"name":"Home","item":SITE+"/"},
        {"@type":"ListItem","position":2,"name":t["label"],"item":url}]},
@@ -180,7 +180,7 @@ def build(t):
       <ul class="checks">
         <li>{CHK}Live in about 14 days</li>
         <li>{CHK}{t['software']}</li>
-        <li>{CHK}3-month minimum, then month to month</li>
+        <li>{CHK}Month to month, no long contract</li>
       </ul>
     </div>
     <div class="stage">
@@ -245,7 +245,7 @@ def build(t):
     pricing = f'''<section class="band tint" id="pricing" aria-labelledby="h-price">
   <div class="wrap">
     <div class="head"><h2 id="h-price">Pricing for {t['plural']}</h2></div>
-    <div class="note card"><p><b>Missed call text back is the Starter plan:</b> $350 a month plus a $1,200 one-time setup. The 3 founding clients pay $300 a month plus $500 setup. 3-month minimum, then month to month. Software and texting fees stay on your own bill.</p><a class="btn sec" href="/#pricing">See all plans</a></div>
+    <div class="note card"><p><b>Missed call text back is in the Starter plan:</b> $297 a month plus a $297 one-time setup, with estimate follow-up and review requests included. The 3 founding clients pay $150 a month plus $100 setup, refunded if they leave within 30 days. Month to month. Software and texting fees stay on your own bill.</p><a class="btn sec" href="/#pricing">See all plans</a></div>
   </div>
 </section>'''
     faq_css = css_of('id="faq"')
